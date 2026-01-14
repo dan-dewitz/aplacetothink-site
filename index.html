@@ -324,13 +324,15 @@
     .financials-table {
       background: white;
       border-radius: 16px;
-      overflow: hidden;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
       margin-top: 40px;
     }
 
     .financials-table table {
       width: 100%;
+      min-width: 600px;
       border-collapse: collapse;
     }
 
